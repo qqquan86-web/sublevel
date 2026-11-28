@@ -2199,17 +2199,17 @@
       "ja": "日本UDG Freshman Cypher 2026とbbs Asia Underground Cypher 2026のメンバー。2026年作『Instinct』はプラグ、レイジ、東京のクラブ・サウンドを混ぜる。"
     },
     "project": {
-      "title": "goldenblue",
-      "type": "single",
-      "date": "2026-10-07",
-      "tracks": 1,
-      "appleUrl": "https://music.apple.com/us/album/goldenblue-single/6815900766?uo=4",
+      "title": "Kiannacore 5",
+      "type": "ep",
+      "date": "2026-11-27",
+      "tracks": 5,
+      "appleUrl": "https://music.apple.com/us/album/kiannacore-5-ep/6836122057?uo=4",
       "preview": {
-        "title": "goldenblue",
-        "durationMs": 220800,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/a7/1d/d4a71d28-afbb-a3a9-e637-b393e4d916bf/mzaf_11788097660557070229.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/59/fa/5759fa5d-0992-84a0-7c01-a5c908711cac/4580789789533.png/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/goldenblue/6815900766?i=6815900767&uo=4"
+        "title": "kickboard",
+        "durationMs": 133332,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/ec/eb/9feceb6e-5d8a-7986-b94e-8848c52ebcbf/mzaf_3501680351023117554.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/27/65/ab276541-3c79-f290-c519-a9563ec779ce/199316864229_cover.jpg/100x100bb.jpg",
+        "appleUrl": "https://music.apple.com/us/album/kickboard/6836122057?i=6836122058&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/jp/artist/kianna/1511764891?uo=4",
@@ -3293,7 +3293,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-11-28",
+      updated: "2026-11-29",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
