@@ -1893,18 +1893,12 @@
       "ja": "UDG CYPHER 2026のIsolYves。2025年EP『EP777』はプラグ、レイジ、デジタル・ポップの間を滑り、フックを強く残す。"
     },
     "project": {
-      "title": "EP777",
+      "title": "PARIS",
       "type": "album",
-      "date": "2025-12-19",
-      "tracks": 7,
-      "appleUrl": "https://music.apple.com/us/album/ep777/1862951048?uo=4",
-      "preview": {
-        "title": "白天鹅号",
-        "durationMs": 144314,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/a3/f7/93a3f72f-f62f-2dde-8693-97a156e6570e/mzaf_7578513261349549588.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/fb/97/cafb9768-8eff-4845-97ab-14f690ffc192/artwork.jpg/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/%E7%99%BD%E5%A4%A9%E9%B9%85%E5%8F%B7/1862951048?i=1862951049&uo=4"
-      }
+      "date": "2026-04-24",
+      "tracks": 3,
+      "appleUrl": "https://music.apple.com/us/album/paris-single/6838244824?uo=4",
+      "preview": null
     },
     "artistAppleUrl": "https://music.apple.com/us/artist/isolyves/1840807930?uo=4",
     "avatar": "avatars/isolyves.jpg",
@@ -2096,17 +2090,17 @@
       "ja": "韓国UDG Freshman Cypher 2026のメンバーで、プロデューサー／ヴォーカリスト。2026年EP『forbidden fruit』はダイジコア、エレクトロニクス、ラップを断片化する。"
     },
     "project": {
-      "title": "forbidden fruit",
-      "type": "ep",
-      "date": "2026-10-30",
-      "tracks": 4,
-      "appleUrl": "https://music.apple.com/us/album/forbidden-fruit-ep/6822115193?uo=4",
+      "title": "guapsamnida",
+      "type": "single",
+      "date": "2026-11-30",
+      "tracks": 1,
+      "appleUrl": "https://music.apple.com/us/album/guapsamnida-single/6835966282?uo=4",
       "preview": {
-        "title": "forbidden fruit",
-        "durationMs": 117170,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/6d/06/bb6d0662-2721-0dbb-81a7-0c5bcb5f77f8/mzaf_8282037466124463701.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/a3/36/4ca3368e-d4b1-fd03-e204-318e4f9197a9/1470.jpg/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/forbidden-fruit/6822115193?i=6822115194&uo=4"
+        "title": "guapsamnida",
+        "durationMs": 108875,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/98/f4/a898f413-adc2-68f9-39dc-4818f6dfb68d/mzaf_8743243560711938618.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/43/3f/b3433fba-0f75-7005-bb0d-bbce28c155d7/1493.jpg/100x100bb.jpg",
+        "appleUrl": "https://music.apple.com/us/album/guapsamnida/6835966282?i=6835966285&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/kr/artist/mitsu/1537920672?uo=4",
@@ -3293,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-11-30",
+      updated: "2026-12-01",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
