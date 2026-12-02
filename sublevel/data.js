@@ -1120,17 +1120,17 @@
       "ja": "フランスとアルゼンチンのルーツを持つパリのラッパー。アメリカのアンダーグラウンド・プラグの漂流感をパリ版に書き換え、フランスにプラグを持ち込んだ先駆者の一人とされる。2026年、Kasper 939との『PRISE STARS』。"
     },
     "project": {
-      "title": "PRISE STARS",
-      "type": "album",
-      "date": "2026-10-16",
-      "tracks": 7,
-      "appleUrl": "https://music.apple.com/us/album/prise-stars/6824044879?uo=4",
+      "title": "NOT HERE",
+      "type": "single",
+      "date": "2026-12-02",
+      "tracks": 1,
+      "appleUrl": "https://music.apple.com/us/album/not-here-single/6841087102?uo=4",
       "preview": {
-        "title": "FIRST LOVE",
-        "durationMs": 108471,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/4f/bc/e34fbc7f-26d3-96df-969b-c37725748fd5/mzaf_5257988044182522856.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/f9/1c/78f91cab-f0a4-4751-4f88-83cae5b7be33/artwork.jpg/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/first-love/6824044879?i=6824044882&uo=4"
+        "title": "NOT HERE",
+        "durationMs": 137739,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/34/3c/64343cac-cdf8-f1d3-63e4-f1479380c4c5/mzaf_14219847505942791006.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/b4/4c/fdb44ca9-2c2b-d9b4-186a-545dec5e5f93/artwork.jpg/100x100bb.jpg",
+        "appleUrl": "https://music.apple.com/us/album/not-here/6841087102?i=6841087104&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/gb/artist/serane/1528640260?uo=4",
@@ -2563,7 +2563,7 @@
       }
     },
     "artistAppleUrl": "https://music.apple.com/kr/artist/sion/1410596394?uo=4",
-    "avatar": "https://cdn-images.dzcdn.net/images/artist/a4fdaae9fd114b4ce57a1c7bbc42f108/500x500-000000-80-0-0.jpg",
+    "avatar": "https://cdn-images.dzcdn.net/images/artist/f3bbbaf2bfb29753f2ebbc65c376d9dd/500x500-000000-80-0-0.jpg",
     "neteaseId": "837022"
   },
   {
@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-01",
+      updated: "2026-12-02",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
