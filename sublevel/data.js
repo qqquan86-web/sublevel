@@ -2245,17 +2245,17 @@
       "ja": "日本UDG Freshman Cypher 2026とbbs Asia Underground Cypher 2026のメンバー。2026年作『Re:Import』はクラウド・ラップの霧とプラグの弾力を引き伸ばす。"
     },
     "project": {
-      "title": "Cradle",
+      "title": "Roblox",
       "type": "single",
-      "date": "2026-10-28",
+      "date": "2026-12-03",
       "tracks": 1,
-      "appleUrl": "https://music.apple.com/us/album/cradle-single/6826141351?uo=4",
+      "appleUrl": "https://music.apple.com/us/album/roblox-single/6840607321?uo=4",
       "preview": {
-        "title": "Cradle",
-        "durationMs": 158118,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/bc/e0/afbce0da-76b0-e717-0881-d0eab41f6c18/mzaf_11998338505458306854.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/5f/97/cb5f9770-84aa-f25f-1abd-95b33c0c193c/4550795892596_cover.jpg/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/cradle/6826141351?i=6826141359&uo=4"
+        "title": "Roblox",
+        "durationMs": 156378,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/9c/f1/469cf127-9689-849f-3321-4a238e07fd02/mzaf_12846814334313585994.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/8e/81/7f8e81b3-a32f-14d9-7ac2-884644a77b1f/4550797109029_cover.png/100x100bb.jpg",
+        "appleUrl": "https://music.apple.com/us/album/roblox/6840607321?i=6840607322&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/jp/artist/yvnlazy/1618545208?uo=4",
@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-02",
+      updated: "2026-12-04",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
