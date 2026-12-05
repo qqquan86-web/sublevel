@@ -1587,17 +1587,17 @@
       "ja": "安徽出身、上海在住のアンダーグラウンド・ラッパーで、Shabby Clubの中心人物。2025年にSEBiiと共作した『潮』はクラウド・ラップ、ハイパーポップ、中国のインターネット・サブカルチャーを燃やす。"
     },
     "project": {
-      "title": "小牌大耍",
+      "title": "大牌小耍",
       "type": "single",
-      "date": "2026-09-11",
-      "tracks": 1,
-      "appleUrl": "https://music.apple.com/us/album/%E5%B0%8F%E7%89%8C%E5%A4%A7%E8%80%8D-single/6807390958?uo=4",
+      "date": "2026-12-05",
+      "tracks": 2,
+      "appleUrl": "https://music.apple.com/us/album/%E5%A4%A7%E7%89%8C%E5%B0%8F%E8%80%8D-single/6841919930?uo=4",
       "preview": {
-        "title": "小牌大耍",
-        "durationMs": 150266,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/38/d5/7338d5f9-0199-55a6-114f-d89f6b38afec/mzaf_3248436060294995517.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/c9/1e/d3c91e6a-d0c5-8bf1-6b4f-dd1f45f7ae2e/cover.jpg/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/%E5%B0%8F%E7%89%8C%E5%A4%A7%E8%80%8D/6807390958?i=6807390967&uo=4"
+        "title": "大牌小耍 (feat. THOME)",
+        "durationMs": 104348,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/c0/ea/32c0ea99-56d2-efda-5dc5-60d94e7e6d02/mzaf_11871938259425619497.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/38/ac/4138acce-d43a-c476-93c5-fa2a306c149f/cover.jpg/100x100bb.jpg",
+        "appleUrl": "https://music.apple.com/us/album/%E5%A4%A7%E7%89%8C%E5%B0%8F%E8%80%8D-feat-thome/6841919930?i=6841919934&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/cn/artist/billionhappy/1528136004?uo=4",
@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-05",
+      updated: "2026-12-06",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
