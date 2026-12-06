@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-06",
+      updated: "2026-12-07",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
