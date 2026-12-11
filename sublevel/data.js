@@ -2347,17 +2347,17 @@
       "ja": "アメリカのアンダーグラウンド・ラッパー。『Half Blood』『Power 4』と継続的なシングルで新しい地下の議論に加わった。ここではメタル・バンドのSlayerではなくslayrを指す。"
     },
     "project": {
-      "title": "remember them days",
+      "title": "Only Us",
       "type": "single",
-      "date": "2026-09-25",
+      "date": "2026-12-10",
       "tracks": 1,
-      "appleUrl": "https://music.apple.com/us/album/remember-them-days-single/6813633582?uo=4",
+      "appleUrl": "https://music.apple.com/us/album/only-us-single/6835410217?uo=4",
       "preview": {
-        "title": "remember them days",
-        "durationMs": 112208,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/24/3b/94243b66-4757-60b3-7b89-2a733f288920/mzaf_16721391426546845402.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/ee/cf/b5eecf00-a71b-0ded-91c1-9b6a828e85e0/196874801147.jpg/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/remember-them-days/6813633582?i=6813633584&uo=4"
+        "title": "Only Us",
+        "durationMs": 189636,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/e4/e1/5ee4e17d-5d54-647e-aa3c-03af114cae91/mzaf_6160857149351174761.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/36/e7/5236e7f7-6572-d4b4-fba8-90d21756be52/823375602125_Cover.jpg/100x100bb.jpg",
+        "appleUrl": "https://music.apple.com/us/album/only-us/6835410217?i=6835410795&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/us/artist/slayr/1676805496?uo=4",
@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-10",
+      updated: "2026-12-11",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
