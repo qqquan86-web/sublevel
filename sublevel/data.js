@@ -2347,17 +2347,17 @@
       "ja": "アメリカのアンダーグラウンド・ラッパー。『Half Blood』『Power 4』と継続的なシングルで新しい地下の議論に加わった。ここではメタル・バンドのSlayerではなくslayrを指す。"
     },
     "project": {
-      "title": "Only Us",
+      "title": "Only Us (from the VALORANT Short Film OPERATION NIGHTFALL)",
       "type": "single",
       "date": "2026-12-10",
       "tracks": 1,
-      "appleUrl": "https://music.apple.com/us/album/only-us-single/6835410217?uo=4",
+      "appleUrl": "https://music.apple.com/us/album/only-us-from-the-valorant-short-film-operation/6835410217?uo=4",
       "preview": {
-        "title": "Only Us",
+        "title": "Only Us (from the VALORANT Short Film OPERATION NIGHTFALL)",
         "durationMs": 189636,
         "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/e4/e1/5ee4e17d-5d54-647e-aa3c-03af114cae91/mzaf_6160857149351174761.plus.aac.p.m4a",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/36/e7/5236e7f7-6572-d4b4-fba8-90d21756be52/823375602125_Cover.jpg/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/only-us/6835410217?i=6835410795&uo=4"
+        "appleUrl": "https://music.apple.com/us/album/only-us-from-the-valorant-short-film-operation-nightfall/6835410217?i=6835410795&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/us/artist/slayr/1676805496?uo=4",
@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-11",
+      updated: "2026-12-12",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
