@@ -124,7 +124,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=863041806",
       "source": "netease",
       "neteaseId": "863041806",
-      "neteasePop": 70,
+      "neteasePop": 65,
       "artistName": "血男孩, Organ Tapes"
     },
     {
@@ -534,20 +534,6 @@ window.SUBLEVEL_TOP_TRACKS = {
   ],
   "sowut": [
     {
-      "title": "Benz Booty (feat. SOWUT)",
-      "album": "#osnrap",
-      "year": "2026",
-      "durationMs": 154368,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=1359451514",
-      "source": "netease",
-      "neteaseId": "1359451514",
-      "neteasePop": 15,
-      "artistName": "高尔宣, SOWUT"
-    },
-    {
       "title": "我们都有毛病才做嘻哈音乐",
       "album": "最佳嘻哈专辑",
       "year": "2026",
@@ -560,6 +546,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "3448585709",
       "neteasePop": 15,
       "artistName": "ØNE J, SOWUT"
+    },
+    {
+      "title": "Benz Booty (feat. SOWUT)",
+      "album": "#osnrap",
+      "year": "2026",
+      "durationMs": 154368,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=1359451514",
+      "source": "netease",
+      "neteaseId": "1359451514",
+      "neteasePop": 10,
+      "artistName": "高尔宣, SOWUT"
     },
     {
       "title": "南部囝仔 feat. SOWUT",
@@ -714,7 +714,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3324385948",
       "source": "netease",
       "neteaseId": "3324385948",
-      "neteasePop": 55,
+      "neteasePop": 50,
       "artistName": "YoungQueenz, N.O.L.Y"
     },
     {
@@ -1058,20 +1058,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Jvcki Wai, Kid Milli, NO:EL, YANGHONGWON, Swings"
     },
     {
-      "title": "180409",
-      "album": "IM",
-      "year": "2026",
-      "durationMs": 238983,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=574919867",
-      "source": "netease",
-      "neteaseId": "574919867",
-      "neteasePop": 45,
-      "artistName": "JUSTHIS, Jvcki Wai, Kid Milli, YANGHONGWON"
-    },
-    {
       "title": "EZ (Prod. Czaer)",
       "album": "스트릿 우먼 파이터2 (SWF2) 크루곡",
       "year": "2026",
@@ -1084,6 +1070,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "2076104325",
       "neteasePop": 45,
       "artistName": "Jvcki Wai"
+    },
+    {
+      "title": "180409",
+      "album": "IM",
+      "year": "2026",
+      "durationMs": 238983,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=574919867",
+      "source": "netease",
+      "neteaseId": "574919867",
+      "neteasePop": 45,
+      "artistName": "JUSTHIS, Jvcki Wai, Kid Milli, YANGHONGWON"
     },
     {
       "title": "Spoil U",
@@ -1254,7 +1254,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1487544567",
       "source": "netease",
       "neteaseId": "1487544567",
-      "neteasePop": 55,
+      "neteasePop": 60,
       "artistName": "血男孩, Tohji, bod [包家巷]"
     },
     {
@@ -2066,20 +2066,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "By Storm, Injury Reserve"
     },
     {
-      "title": "Best Interest",
-      "album": "My Ghosts Go Ghost",
-      "year": "2026",
-      "durationMs": 268448,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3339934790",
-      "source": "netease",
-      "neteaseId": "3339934790",
-      "neteasePop": 10,
-      "artistName": "By Storm, Injury Reserve, Billy Woods"
-    },
-    {
       "title": "No One Is Following Me",
       "album": "No One Is Following Me",
       "year": "2026",
@@ -2092,6 +2078,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "2119527489",
       "neteasePop": 10,
       "artistName": "By Storm"
+    },
+    {
+      "title": "Double Trio",
+      "album": "Double Trio",
+      "year": "2026",
+      "durationMs": 416202,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=2062683713",
+      "source": "netease",
+      "neteaseId": "2062683713",
+      "neteasePop": 10,
+      "artistName": "By Storm, Injury Reserve"
     }
   ],
   "blackhaine": [
@@ -2674,7 +2674,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3446397360",
       "source": "netease",
       "neteaseId": "3446397360",
-      "neteasePop": 30,
+      "neteasePop": 25,
       "artistName": "Kisso Cotty, angelicxmei"
     },
     {
@@ -2716,7 +2716,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3319930446",
       "source": "netease",
       "neteaseId": "3319930446",
-      "neteasePop": 25,
+      "neteasePop": 20,
       "artistName": "Kisso Cotty, Yung Frendi"
     },
     {
@@ -2820,20 +2820,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Vovo Weng"
     },
     {
-      "title": "WHY",
-      "album": "VOVO WENG",
-      "year": "2026",
-      "durationMs": 122727,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3439417845",
-      "source": "netease",
-      "neteaseId": "3439417845",
-      "neteasePop": 15,
-      "artistName": "Vovo Weng"
-    },
-    {
       "title": "SUZUKI NEX",
       "album": "VOVO WENG",
       "year": "2026",
@@ -2844,20 +2830,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3439417339",
       "source": "netease",
       "neteaseId": "3439417339",
-      "neteasePop": 15,
+      "neteasePop": 20,
       "artistName": "Vovo Weng"
     },
     {
-      "title": "사랑이란 말로",
+      "title": "WHY",
       "album": "VOVO WENG",
       "year": "2026",
-      "durationMs": 143736,
+      "durationMs": 122727,
       "previewUrl": null,
       "artwork": null,
       "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3439417340",
+      "externalUrl": "https://music.163.com/song?id=3439417845",
       "source": "netease",
-      "neteaseId": "3439417340",
+      "neteaseId": "3439417845",
       "neteasePop": 15,
       "artistName": "Vovo Weng"
     },
@@ -2887,6 +2873,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "source": "netease",
       "neteaseId": "3439417848",
       "neteasePop": 15,
+      "artistName": "Vovo Weng"
+    },
+    {
+      "title": "사랑이란 말로",
+      "album": "VOVO WENG",
+      "year": "2026",
+      "durationMs": 143736,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3439417340",
+      "source": "netease",
+      "neteaseId": "3439417340",
+      "neteasePop": 10,
       "artistName": "Vovo Weng"
     },
     {
@@ -2958,7 +2958,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3369765683",
       "source": "netease",
       "neteaseId": "3369765683",
-      "neteasePop": 40,
+      "neteasePop": 45,
       "artistName": "Chilloud"
     },
     {
@@ -3174,20 +3174,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "yeil"
     },
     {
-      "title": "러브스토리.. (feat. markisa)",
-      "album": "heart pop",
-      "year": "2026",
-      "durationMs": 144964,
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/d7/d4/2cd7d4c8-725a-125e-6b31-970793b092b9/mzaf_6531866188648648302.plus.aac.p.m4a",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/23/fe/b923fef1-f9dd-3bf0-0245-c130f28c0eae/artwork.jpg/100x100bb.jpg",
-      "appleUrl": "https://music.apple.com/us/album/%EB%9F%AC%EB%B8%8C%EC%8A%A4%ED%86%A0%EB%A6%AC-feat-markisa/1879689708?i=1879689717&uo=4",
-      "externalUrl": "https://music.163.com/song?id=3351726648",
-      "source": "netease",
-      "neteaseId": "3351726648",
-      "neteasePop": 45,
-      "artistName": "markisa, yeil"
-    },
-    {
       "title": "아이러니한 사이",
       "album": "heart pop",
       "year": "2026",
@@ -3200,6 +3186,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "3351727930",
       "neteasePop": 45,
       "artistName": "yeil"
+    },
+    {
+      "title": "러브스토리.. (feat. markisa)",
+      "album": "heart pop",
+      "year": "2026",
+      "durationMs": 144964,
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/d7/d4/2cd7d4c8-725a-125e-6b31-970793b092b9/mzaf_6531866188648648302.plus.aac.p.m4a",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/23/fe/b923fef1-f9dd-3bf0-0245-c130f28c0eae/artwork.jpg/100x100bb.jpg",
+      "appleUrl": "https://music.apple.com/us/album/%EB%9F%AC%EB%B8%8C%EC%8A%A4%ED%86%A0%EB%A6%AC-feat-markisa/1879689708?i=1879689717&uo=4",
+      "externalUrl": "https://music.163.com/song?id=3351726648",
+      "source": "netease",
+      "neteaseId": "3351726648",
+      "neteasePop": 40,
+      "artistName": "markisa, yeil"
     },
     {
       "title": "heart pop",
@@ -3824,7 +3824,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3458236645",
       "source": "netease",
       "neteaseId": "3458236645",
-      "neteasePop": 90,
+      "neteasePop": 85,
       "artistName": "TrickYzb, 等一下就回家"
     },
     {
@@ -3880,7 +3880,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3431699239",
       "source": "netease",
       "neteaseId": "3431699239",
-      "neteasePop": 80,
+      "neteasePop": 75,
       "artistName": "TrickYzb"
     },
     {
@@ -5130,7 +5130,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1409949718",
       "source": "netease",
       "neteaseId": "1409949718",
-      "neteasePop": 35,
+      "neteasePop": 40,
       "artistName": "mitsu"
     },
     {
@@ -5144,7 +5144,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1434046302",
       "source": "netease",
       "neteaseId": "1434046302",
-      "neteasePop": 35,
+      "neteasePop": 40,
       "artistName": "mitsu, crusifye"
     },
     {
@@ -5400,7 +5400,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3454651388",
       "source": "netease",
       "neteaseId": "3454651388",
-      "neteasePop": 50,
+      "neteasePop": 45,
       "artistName": "Kianna, Ludio, Yvnlazy, Siero, octopus nakamura, ksbi, Letsu, ggslayer, twocupshawty"
     },
     {
@@ -5484,7 +5484,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3315320995",
       "source": "netease",
       "neteaseId": "3315320995",
-      "neteasePop": 15,
+      "neteasePop": 20,
       "artistName": "Kianna, Shiroko raccz"
     },
     {
@@ -5528,7 +5528,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3320082007",
       "source": "netease",
       "neteaseId": "3320082007",
-      "neteasePop": 80,
+      "neteasePop": 75,
       "artistName": "Yvnlazy"
     },
     {
@@ -5640,7 +5640,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3454651388",
       "source": "netease",
       "neteaseId": "3454651388",
-      "neteasePop": 50,
+      "neteasePop": 45,
       "artistName": "Kianna, Ludio, Yvnlazy, Siero, octopus nakamura, ksbi, Letsu, ggslayer, twocupshawty"
     }
   ],
@@ -6052,7 +6052,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3440165223",
       "source": "netease",
       "neteaseId": "3440165223",
-      "neteasePop": 80,
+      "neteasePop": 75,
       "artistName": "MoFly"
     },
     {
@@ -6308,7 +6308,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3452886560",
       "source": "netease",
       "neteaseId": "3452886560",
-      "neteasePop": 95,
+      "neteasePop": 90,
       "artistName": "Arthurnevawakes"
     },
     {
@@ -6468,6 +6468,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Etienne De Crécy, Sion"
     },
     {
+      "title": "Cashish",
+      "album": "Cashish EP",
+      "year": "2026",
+      "durationMs": 370915,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=28353599",
+      "source": "netease",
+      "neteaseId": "28353599",
+      "neteasePop": 10,
+      "artistName": "Sion"
+    },
+    {
       "title": "Da Da Da (Original Mix)",
       "album": "Want You",
       "year": "2026",
@@ -6478,20 +6492,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=505580750",
       "source": "netease",
       "neteaseId": "505580750",
-      "neteasePop": 10,
-      "artistName": "Sion"
-    },
-    {
-      "title": "Ooh She Sexy",
-      "album": "Cashish EP",
-      "year": "2026",
-      "durationMs": 381283,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=28353600",
-      "source": "netease",
-      "neteaseId": "28353600",
       "neteasePop": 10,
       "artistName": "Sion"
     }
@@ -7828,7 +7828,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=2703352538",
       "source": "netease",
       "neteaseId": "2703352538",
-      "neteasePop": 80,
+      "neteasePop": 75,
       "artistName": "Molly Yam, Loco"
     },
     {
@@ -8282,7 +8282,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3440199781",
       "source": "netease",
       "neteaseId": "3440199781",
-      "neteasePop": 25,
+      "neteasePop": 20,
       "artistName": "pakaowlla"
     },
     {
