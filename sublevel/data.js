@@ -2563,7 +2563,7 @@
       }
     },
     "artistAppleUrl": "https://music.apple.com/kr/artist/sion/1410596394?uo=4",
-    "avatar": "https://cdn-images.dzcdn.net/images/artist/a4fdaae9fd114b4ce57a1c7bbc42f108/500x500-000000-80-0-0.jpg",
+    "avatar": "https://cdn-images.dzcdn.net/images/artist/c3512109705bd1ed830ee83fc048cae0/500x500-000000-80-0-0.jpg",
     "neteaseId": "837022"
   },
   {
@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-14",
+      updated: "2026-12-15",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
