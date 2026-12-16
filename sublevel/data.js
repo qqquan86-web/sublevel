@@ -453,17 +453,17 @@
       "ja": "台北のラッパー。バトル・ラップ、実験的なプロダクション、メロディック・ラップを行き来し、ひとつのシーンに固定されることを拒む。2026年『GOOD4SUMMER』でも新しい重心を探している。"
     },
     "project": {
-      "title": "GOOD4SUMMER",
-      "type": "album",
-      "date": "2026-09-11",
-      "tracks": 10,
-      "appleUrl": "https://music.apple.com/us/album/good4summer/6805065277?uo=4",
+      "title": "不重要",
+      "type": "single",
+      "date": "2026-12-16",
+      "tracks": 1,
+      "appleUrl": "https://music.apple.com/us/album/%E4%B8%8D%E9%87%8D%E8%A6%81-single/6844880725?uo=4",
       "preview": {
-        "title": "247YLSWAGGIN (feat. STACO & T-PLUZ)",
-        "durationMs": 183429,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/0b/dd/330bddc7-cec8-00dd-337f-3e73c262caf9/mzaf_7316736770040437553.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/9d/63/8e9d632b-2c3b-ac5d-52e3-9e4149cc6bd7/4711548162896.png/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/247ylswaggin-feat-staco-t-pluz/6805065277?i=6805065278&uo=4"
+        "title": "不重要",
+        "durationMs": 205714,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/a7/02/b9a702a4-9a88-f0ed-eb0e-48348e8ea0c3/mzaf_3453111221153381089.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/28/c3/de28c3c8-8cd4-1b4a-34e2-8d5fac4babd2/4711720359298_new.jpg/100x100bb.jpg",
+        "appleUrl": "https://music.apple.com/us/album/%E4%B8%8D%E9%87%8D%E8%A6%81/6844880725?i=6844880726&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/tw/artist/sowut/1138324311?uo=4",
@@ -2563,7 +2563,7 @@
       }
     },
     "artistAppleUrl": "https://music.apple.com/kr/artist/sion/1410596394?uo=4",
-    "avatar": "https://cdn-images.dzcdn.net/images/artist/c3512109705bd1ed830ee83fc048cae0/500x500-000000-80-0-0.jpg",
+    "avatar": "https://cdn-images.dzcdn.net/images/artist/a4fdaae9fd114b4ce57a1c7bbc42f108/500x500-000000-80-0-0.jpg",
     "neteaseId": "837022"
   },
   {
@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-15",
+      updated: "2026-12-16",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
