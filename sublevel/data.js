@@ -1841,17 +1841,17 @@
       "ja": "UDG CYPHER 2026のメンバー。2026年作『LAB』はプラグ、クラウド・ラップ、ゆったりしたメロディック・ラップを一枚のシーンとして広げる。"
     },
     "project": {
-      "title": "LAB",
-      "type": "album",
-      "date": "2026-09-11",
-      "tracks": 11,
-      "appleUrl": "https://music.apple.com/us/album/lab/6808506078?uo=4",
+      "title": "主打歌",
+      "type": "single",
+      "date": "2026-12-17",
+      "tracks": 1,
+      "appleUrl": "https://music.apple.com/us/album/%E4%B8%BB%E6%89%93%E6%AD%8C-single/6848039671?uo=4",
       "preview": {
-        "title": "Hit Dat Lick",
-        "durationMs": 147500,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/4e/b5/924eb5bb-ba6d-e3fd-41f9-03dd566bc8f5/mzaf_1670162670999738010.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/76/fc/db76fc16-b5cd-752b-c889-bb6a69dfa5b3/885288360295.jpg/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/hit-dat-lick/6808506078?i=6808506084&uo=4"
+        "title": "主打歌",
+        "durationMs": 155476,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/62/99/9e62991e-8f6f-4239-8bbc-4ba9f4a81ac3/mzaf_10480306756348279575.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/66/98/386698d8-dca5-302c-72f8-cbe2a113cac3/4711720360522.jpg/100x100bb.jpg",
+        "appleUrl": "https://music.apple.com/us/album/%E4%B8%BB%E6%89%93%E6%AD%8C/6848039671?i=6848039672&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/us/artist/losty/1582693499?uo=4",
@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-17",
+      updated: "2026-12-18",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
