@@ -453,17 +453,17 @@
       "ja": "台北のラッパー。バトル・ラップ、実験的なプロダクション、メロディック・ラップを行き来し、ひとつのシーンに固定されることを拒む。2026年『GOOD4SUMMER』でも新しい重心を探している。"
     },
     "project": {
-      "title": "不重要",
+      "title": "SWAGGE",
       "type": "single",
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "tracks": 1,
-      "appleUrl": "https://music.apple.com/us/album/%E4%B8%8D%E9%87%8D%E8%A6%81-single/6844880725?uo=4",
+      "appleUrl": "https://music.apple.com/us/album/swagge-single/6823595872?uo=4",
       "preview": {
-        "title": "不重要",
-        "durationMs": 205714,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/a7/02/b9a702a4-9a88-f0ed-eb0e-48348e8ea0c3/mzaf_3453111221153381089.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/28/c3/de28c3c8-8cd4-1b4a-34e2-8d5fac4babd2/4711720359298_new.jpg/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/%E4%B8%8D%E9%87%8D%E8%A6%81/6844880725?i=6844880726&uo=4"
+        "title": "SWAGGE",
+        "durationMs": 138182,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/ac/69/c0ac69e0-a0a6-87c9-473f-0866a5764a5d/mzaf_9380967826644489724.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/cb/ed/d4cbed82-0600-09a3-4c4a-a7507c3beb44/4711548168300.png/100x100bb.jpg",
+        "appleUrl": "https://music.apple.com/us/album/swagge/6823595872?i=6823595873&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/tw/artist/sowut/1138324311?uo=4",
@@ -2090,17 +2090,17 @@
       "ja": "韓国UDG Freshman Cypher 2026のメンバーで、プロデューサー／ヴォーカリスト。2026年EP『forbidden fruit』はダイジコア、エレクトロニクス、ラップを断片化する。"
     },
     "project": {
-      "title": "guapsamnida",
+      "title": "never lack",
       "type": "single",
-      "date": "2026-11-30",
+      "date": "2026-12-18",
       "tracks": 1,
-      "appleUrl": "https://music.apple.com/us/album/guapsamnida-single/6835966282?uo=4",
+      "appleUrl": "https://music.apple.com/us/album/never-lack-single/6846506016?uo=4",
       "preview": {
-        "title": "guapsamnida",
-        "durationMs": 108875,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/98/f4/a898f413-adc2-68f9-39dc-4818f6dfb68d/mzaf_8743243560711938618.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/43/3f/b3433fba-0f75-7005-bb0d-bbce28c155d7/1493.jpg/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/guapsamnida/6835966282?i=6835966285&uo=4"
+        "title": "never lack",
+        "durationMs": 192000,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/45/ed/2045ed09-4a16-fe91-8423-6aad11fe389a/mzaf_4787701055175061105.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/c6/6d/b9c66d0f-dcc5-4c80-d2cf-b5e81bfe76b3/1501.jpg/100x100bb.jpg",
+        "appleUrl": "https://music.apple.com/us/album/never-lack/6846506016?i=6846506230&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/kr/artist/mitsu/1537920672?uo=4",
@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-18",
+      updated: "2026-12-19",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
