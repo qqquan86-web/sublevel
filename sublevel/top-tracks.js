@@ -6582,20 +6582,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "黄格雷, 狂兆北"
     },
     {
-      "title": "爆炸脑神经",
-      "album": "狂爱热气象",
-      "year": "2026",
-      "durationMs": 137839,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3372192785",
-      "source": "netease",
-      "neteaseId": "3372192785",
-      "neteasePop": 85,
-      "artistName": "狂兆北, 老子阿强"
-    },
-    {
       "title": "适当经历",
       "album": "狂爱热气象",
       "year": "2026",
@@ -6608,6 +6594,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "2164294322",
       "neteasePop": 85,
       "artistName": "狂兆北, Alexxx"
+    },
+    {
+      "title": "爆炸脑神经",
+      "album": "狂爱热气象",
+      "year": "2026",
+      "durationMs": 137839,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3372192785",
+      "source": "netease",
+      "neteaseId": "3372192785",
+      "neteasePop": 85,
+      "artistName": "狂兆北, 老子阿强"
     },
     {
       "title": "患者",
