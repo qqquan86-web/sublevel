@@ -1841,17 +1841,17 @@
       "ja": "UDG CYPHER 2026のメンバー。2026年作『LAB』はプラグ、クラウド・ラップ、ゆったりしたメロディック・ラップを一枚のシーンとして広げる。"
     },
     "project": {
-      "title": "主打歌",
+      "title": "對",
       "type": "single",
-      "date": "2026-12-17",
+      "date": "2026-12-21",
       "tracks": 1,
-      "appleUrl": "https://music.apple.com/us/album/%E4%B8%BB%E6%89%93%E6%AD%8C-single/6848039671?uo=4",
+      "appleUrl": "https://music.apple.com/us/album/%E5%B0%8D-single/6848656388?uo=4",
       "preview": {
-        "title": "主打歌",
-        "durationMs": 155476,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/62/99/9e62991e-8f6f-4239-8bbc-4ba9f4a81ac3/mzaf_10480306756348279575.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/66/98/386698d8-dca5-302c-72f8-cbe2a113cac3/4711720360522.jpg/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/%E4%B8%BB%E6%89%93%E6%AD%8C/6848039671?i=6848039672&uo=4"
+        "title": "對",
+        "durationMs": 130752,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/e5/9b/bee59b28-fdb5-c170-9782-b39e4b67f062/mzaf_2917394352454501863.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/fb/37/fcfb37ac-c216-a8fc-938d-aed278c7210d/artwork.jpg/100x100bb.jpg",
+        "appleUrl": "https://music.apple.com/us/album/%E5%B0%8D/6848656388?i=6848656689&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/us/artist/losty/1582693499?uo=4",
@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-21",
+      updated: "2026-12-22",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
