@@ -812,17 +812,17 @@
       "ja": "日本のアンダーグラウンド・ポップとラップの境界にいる異物。苦いほど甘いメロディ、デジタル・ハードコアとハイパーポップを行き来するビート。2024年EP『Big Hard Tennis』が歪んだ名刺。"
     },
     "project": {
-      "title": "Zombie Love",
+      "title": "Ceremony",
       "type": "single",
-      "date": "2026-05-20",
+      "date": "2026-12-23",
       "tracks": 1,
-      "appleUrl": "https://music.apple.com/us/album/zombie-love-single/6766748501?uo=4",
+      "appleUrl": "https://music.apple.com/us/album/ceremony-single/6844842817?uo=4",
       "preview": {
-        "title": "Zombie Love",
-        "durationMs": 130049,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/c5/69/18c56981-e439-13d9-7acb-ce3b6ab53eb0/mzaf_18161753115443461250.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/b2/eb/30b2eb84-375e-7dca-3d5f-c55e45ee0cd6/4550756210872_cover.png/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/zombie-love/6766748501?i=6766748508&uo=4"
+        "title": "Ceremony",
+        "durationMs": 153846,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/cb/f1/5bcbf1f6-5981-cbab-ae8c-7292208f5c2c/mzaf_15541166762671169895.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/9c/ae/e09caefd-5d99-e63f-a225-63f8169b752a/4550797449996_cover.png/100x100bb.jpg",
+        "appleUrl": "https://music.apple.com/us/album/ceremony/6844842817?i=6844842820&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/jp/artist/lil-soft-tennis/1438054408?uo=4",
@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-23",
+      updated: "2026-12-24",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
