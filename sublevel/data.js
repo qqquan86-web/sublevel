@@ -1228,17 +1228,17 @@
       "ja": "Klay137の最近の中国ラップ総括に登場した静かな名前。2026年作『Melted Summer Dream』はメロディック・ラップ、オルタナティブR&B、ベッドルーム・ポップの霞みを混ぜる。"
     },
     "project": {
-      "title": "Melted Summer Dream",
-      "type": "album",
-      "date": "2026-10-17",
-      "tracks": 11,
-      "appleUrl": "https://music.apple.com/us/album/melted-summer-dream/6821288470?uo=4",
+      "title": "ocean",
+      "type": "single",
+      "date": "2026-12-25",
+      "tracks": 1,
+      "appleUrl": "https://music.apple.com/us/album/ocean-single/6848985657?uo=4",
       "preview": {
-        "title": "How did the dream begin?",
-        "durationMs": 57049,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/16/c6/7f16c617-2f29-3e1e-ef2b-f0d537eb1ff5/mzaf_2234689396462011701.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/90/d1/7a90d1f8-0cc8-38a7-415b-75a4197f228f/6932897006022.jpg/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/how-did-the-dream-begin/6821288470?i=6821288471&uo=4"
+        "title": "ocean",
+        "durationMs": 118613,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/bf/d2/78bfd2a8-1779-8149-2acc-e34602cf2044/mzaf_8518073056330517970.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/c0/dd/b2c0dde7-dac1-5fac-003c-8702651ee4c4/6933264404670.jpg/100x100bb.jpg",
+        "appleUrl": "https://music.apple.com/us/album/ocean/6848985657?i=6848985659&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/us/artist/kisso-cotty/1743154999?uo=4",
@@ -2156,7 +2156,7 @@
       }
     },
     "artistAppleUrl": "https://music.apple.com/kr/artist/sei/1844291283?uo=4",
-    "avatar": "https://cdn-images.dzcdn.net/images/artist/e23066163f21176a822b54001ee648a2/500x500-000000-80-0-0.jpg",
+    "avatar": "https://cdn-images.dzcdn.net/images/artist/2d86b10497657765ec12c8ae5ff59df0/500x500-000000-80-0-0.jpg",
     "neteaseId": "52574150"
   },
   {
@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-25",
+      updated: "2026-12-26",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },
