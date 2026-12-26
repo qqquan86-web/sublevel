@@ -2156,7 +2156,7 @@
       }
     },
     "artistAppleUrl": "https://music.apple.com/kr/artist/sei/1844291283?uo=4",
-    "avatar": "https://cdn-images.dzcdn.net/images/artist/2d86b10497657765ec12c8ae5ff59df0/500x500-000000-80-0-0.jpg",
+    "avatar": "https://cdn-images.dzcdn.net/images/artist/e23066163f21176a822b54001ee648a2/500x500-000000-80-0-0.jpg",
     "neteaseId": "52574150"
   },
   {
@@ -2503,11 +2503,11 @@
       "ja": "深圳／上海のコレクティブDARK9COMMUNITYのメンバーで、中国UDGシーンの安定した若い声。2026年EP『:)』はレイジとメロディック・ラップを近づける。"
     },
     "project": {
-      "title": ":)",
-      "type": "ep",
-      "date": "2026-05-09",
-      "tracks": 5,
-      "appleUrl": "https://music.apple.com/us/album/ep/1895918651?uo=4",
+      "title": "Smiling Friends",
+      "type": "single",
+      "date": "2026-12-26",
+      "tracks": 1,
+      "appleUrl": "https://music.apple.com/us/album/smiling-friends-single/6850572124?uo=4",
       "preview": null
     },
     "artistAppleUrl": "https://music.apple.com/us/artist/arthurnevawakes/1725095916?uo=4",
@@ -2563,7 +2563,7 @@
       }
     },
     "artistAppleUrl": "https://music.apple.com/kr/artist/sion/1410596394?uo=4",
-    "avatar": "https://cdn-images.dzcdn.net/images/artist/a4fdaae9fd114b4ce57a1c7bbc42f108/500x500-000000-80-0-0.jpg",
+    "avatar": "https://cdn-images.dzcdn.net/images/artist/f3bbbaf2bfb29753f2ebbc65c376d9dd/500x500-000000-80-0-0.jpg",
     "neteaseId": "837022"
   },
   {
@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-26",
+      updated: "2026-12-27",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },

@@ -238,7 +238,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3317670133",
       "source": "netease",
       "neteaseId": "3317670133",
-      "neteasePop": 90,
+      "neteasePop": 85,
       "artistName": "Yaka, 99 God"
     },
     {
@@ -300,6 +300,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Scintii, Charity SsB"
     },
     {
+      "title": "漩渦",
+      "album": "漩渦",
+      "year": "2020",
+      "durationMs": 156000,
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0d/3a/75/0d3a75d4-553d-65e6-a36a-5b64041a34ad/mzaf_13270108509572490902.plus.aac.p.m4a",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/53/68/b7/5368b7ef-76c0-cad3-0a01-c3759844ef34/5054526989580_1.jpg/100x100bb.jpg",
+      "appleUrl": "https://music.apple.com/us/album/%E6%BC%A9%E6%B8%A6/1494211039?i=1494211043&uo=4",
+      "externalUrl": "https://music.163.com/song?id=1415551898",
+      "source": "netease",
+      "neteaseId": "1415551898",
+      "neteasePop": 10,
+      "artistName": "Charity SsB, Miraisenshi"
+    },
+    {
       "title": "星火 tanabata",
       "album": "wetlands, harbours... and stations in between",
       "year": "2026",
@@ -340,20 +354,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "1809251850",
       "neteasePop": 5,
       "artistName": "Charity SsB, YOUNG13DABABY, Bloodz Boi"
-    },
-    {
-      "title": "漩渦",
-      "album": "漩渦",
-      "year": "2020",
-      "durationMs": 156000,
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0d/3a/75/0d3a75d4-553d-65e6-a36a-5b64041a34ad/mzaf_13270108509572490902.plus.aac.p.m4a",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/53/68/b7/5368b7ef-76c0-cad3-0a01-c3759844ef34/5054526989580_1.jpg/100x100bb.jpg",
-      "appleUrl": "https://music.apple.com/us/album/%E6%BC%A9%E6%B8%A6/1494211039?i=1494211043&uo=4",
-      "externalUrl": "https://music.163.com/song?id=1415551898",
-      "source": "netease",
-      "neteaseId": "1415551898",
-      "neteasePop": 5,
-      "artistName": "Charity SsB, Miraisenshi"
     },
     {
       "title": "Plastic Organ",
@@ -798,7 +798,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3324385951",
       "source": "netease",
       "neteaseId": "3324385951",
-      "neteasePop": 40,
+      "neteasePop": 35,
       "artistName": "YoungQueenz, N.O.L.Y"
     },
     {
@@ -1210,7 +1210,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=2079399862",
       "source": "netease",
       "neteaseId": "2079399862",
-      "neteasePop": 20,
+      "neteasePop": 15,
       "artistName": "Young K, CHOILB"
     },
     {
@@ -1722,7 +1722,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1397613161",
       "source": "netease",
       "neteaseId": "1397613161",
-      "neteasePop": 25,
+      "neteasePop": 20,
       "artistName": "Clipping."
     },
     {
@@ -2096,6 +2096,20 @@ window.SUBLEVEL_TOP_TRACKS = {
   ],
   "blackhaine": [
     {
+      "title": "Spirit",
+      "album": "Saints in the Wethouse",
+      "year": "2026",
+      "durationMs": 352862,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3457878915",
+      "source": "netease",
+      "neteaseId": "3457878915",
+      "neteasePop": 15,
+      "artistName": "Blackhaine"
+    },
+    {
       "title": "The Fall (feat. Iceboy Violet)",
       "album": "Armour",
       "year": "2026",
@@ -2220,20 +2234,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "2065877944",
       "neteasePop": 10,
       "artistName": "Aho Ssan, Blackhaine"
-    },
-    {
-      "title": "Consumer",
-      "album": "Consumer",
-      "year": "2026",
-      "durationMs": 233587,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3440295965",
-      "source": "netease",
-      "neteaseId": "3440295965",
-      "neteasePop": 10,
-      "artistName": "Blackhaine"
     }
   ],
   "nukuluk": [
@@ -2588,7 +2588,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3451456375",
       "source": "netease",
       "neteaseId": "3451456375",
-      "neteasePop": 75,
+      "neteasePop": 80,
       "artistName": "地下少女樂隊"
     },
     {
@@ -2720,6 +2720,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Kisso Cotty, Yung Frendi"
     },
     {
+      "title": "ocean",
+      "album": "ocean",
+      "year": "2026",
+      "durationMs": 118613,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3674840315",
+      "source": "netease",
+      "neteaseId": "3674840315",
+      "neteasePop": 20,
+      "artistName": "Kisso Cotty, raysen"
+    },
+    {
       "title": "Lollipop",
       "album": "Melted Summer Dream",
       "year": "2026",
@@ -2788,20 +2802,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "3446398193",
       "neteasePop": 15,
       "artistName": "Kisso Cotty, alyorra"
-    },
-    {
-      "title": "I opened the door",
-      "album": "Melted Summer Dream",
-      "year": "2026",
-      "durationMs": 152486,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3446397362",
-      "source": "netease",
-      "neteaseId": "3446397362",
-      "neteasePop": 15,
-      "artistName": "Kisso Cotty"
     }
   ],
   "vovo-weng": [
@@ -2830,7 +2830,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3439417845",
       "source": "netease",
       "neteaseId": "3439417845",
-      "neteasePop": 15,
+      "neteasePop": 20,
       "artistName": "Vovo Weng"
     },
     {
@@ -3018,20 +3018,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Chilloud"
     },
     {
-      "title": "SHUT UP",
-      "album": "생각지우기 unthink",
-      "year": "2026",
-      "durationMs": 119551,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3369765678",
-      "source": "netease",
-      "neteaseId": "3369765678",
-      "neteasePop": 20,
-      "artistName": "Chilloud"
-    },
-    {
       "title": "plastic memories",
       "album": "생각지우기 unthink",
       "year": "2026",
@@ -3046,6 +3032,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Chilloud"
     },
     {
+      "title": "SHUT UP",
+      "album": "생각지우기 unthink",
+      "year": "2026",
+      "durationMs": 119551,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3369765678",
+      "source": "netease",
+      "neteaseId": "3369765678",
+      "neteasePop": 15,
+      "artistName": "Chilloud"
+    },
+    {
       "title": "다시 (inst.)",
       "album": "생각지우기 unthink",
       "year": "2026",
@@ -3056,7 +3056,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3369766094",
       "source": "netease",
       "neteaseId": "3369766094",
-      "neteasePop": 20,
+      "neteasePop": 15,
       "artistName": "Chilloud"
     },
     {
@@ -3142,7 +3142,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3351727929",
       "source": "netease",
       "neteaseId": "3351727929",
-      "neteasePop": 60,
+      "neteasePop": 55,
       "artistName": "yeil"
     },
     {
@@ -3170,7 +3170,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3351726648",
       "source": "netease",
       "neteaseId": "3351726648",
-      "neteasePop": 45,
+      "neteasePop": 40,
       "artistName": "markisa, yeil"
     },
     {
@@ -3510,7 +3510,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3465253086",
       "source": "netease",
       "neteaseId": "3465253086",
-      "neteasePop": 100,
+      "neteasePop": 95,
       "artistName": "nahno, skiboyvv"
     }
   ],
@@ -3852,7 +3852,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3458236645",
       "source": "netease",
       "neteaseId": "3458236645",
-      "neteasePop": 85,
+      "neteasePop": 80,
       "artistName": "TrickYzb, 等一下就回家"
     },
     {
@@ -4590,7 +4590,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3330657414",
       "source": "netease",
       "neteaseId": "3330657414",
-      "neteasePop": 85,
+      "neteasePop": 90,
       "artistName": "IsolYves"
     },
     {
@@ -5144,7 +5144,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1409949718",
       "source": "netease",
       "neteaseId": "1409949718",
-      "neteasePop": 35,
+      "neteasePop": 30,
       "artistName": "mitsu"
     },
     {
@@ -5868,7 +5868,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3391395334",
       "source": "netease",
       "neteaseId": "3391395334",
-      "neteasePop": 95,
+      "neteasePop": 90,
       "artistName": "Tiffany Day, slayr"
     },
     {
@@ -6066,7 +6066,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3449234300",
       "source": "netease",
       "neteaseId": "3449234300",
-      "neteasePop": 80,
+      "neteasePop": 75,
       "artistName": "MoFly"
     }
   ],
@@ -8226,7 +8226,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3440200427",
       "source": "netease",
       "neteaseId": "3440200427",
-      "neteasePop": 25,
+      "neteasePop": 20,
       "artistName": "pakaowlla"
     },
     {
@@ -8354,21 +8354,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3348258770",
       "source": "netease",
       "neteaseId": "3348258770",
-      "neteasePop": 20,
-      "artistName": "KARAIKA"
-    },
-    {
-      "title": "辣椒肉242",
-      "album": "Rx010",
-      "year": "2026",
-      "durationMs": 71304,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3348261386",
-      "source": "netease",
-      "neteaseId": "3348261386",
-      "neteasePop": 10,
+      "neteasePop": 15,
       "artistName": "KARAIKA"
     },
     {
@@ -8482,6 +8468,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "2635827115",
       "neteasePop": 10,
       "artistName": "DAYDONTCRY, KARAIKA"
+    },
+    {
+      "title": "STI (feat. nesi)",
+      "album": "Rx010",
+      "year": "2026",
+      "durationMs": 94814,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3348258771",
+      "source": "netease",
+      "neteaseId": "3348258771",
+      "neteasePop": 10,
+      "artistName": "KARAIKA, Nesi"
     }
   ]
 };
