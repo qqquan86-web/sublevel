@@ -2142,21 +2142,21 @@
       "ja": "韓国UDG Freshman Cypher 2026のメンバーで、オーディオ・エディット担当。2026年シングル「rogue-like」はオルタナティブ・ポップとラップを折り重ねる。"
     },
     "project": {
-      "title": "chrysanthemum",
+      "title": "same as what it was",
       "type": "single",
-      "date": "2026-11-25",
+      "date": "2026-12-31",
       "tracks": 1,
-      "appleUrl": "https://music.apple.com/us/album/chrysanthemum-single/6833425807?uo=4",
+      "appleUrl": "https://music.apple.com/us/album/same-as-what-it-was-single/6852848558?uo=4",
       "preview": {
-        "title": "chrysanthemum",
-        "durationMs": 106466,
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/b4/b4/aab4b4e6-2d7f-af47-0750-b120ca3f6425/mzaf_7286682893071032731.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/76/bb/3d76bb61-5645-961a-afc4-adb54a68c7bb/715778503737_cover.jpg/100x100bb.jpg",
-        "appleUrl": "https://music.apple.com/us/album/chrysanthemum/6833425807?i=6833425808&uo=4"
+        "title": "same as what it was",
+        "durationMs": 137288,
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/97/ea/f197ea1f-f8c3-a412-9b26-56aebe2a6e84/mzaf_7494238167805916577.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/1d/04/d61d0486-1a3c-e22c-4842-80f64d39db3f/artwork.jpg/100x100bb.jpg",
+        "appleUrl": "https://music.apple.com/us/album/same-as-what-it-was/6852848558?i=6852848559&uo=4"
       }
     },
     "artistAppleUrl": "https://music.apple.com/kr/artist/sei/1844291283?uo=4",
-    "avatar": "https://cdn-images.dzcdn.net/images/artist/e0a7e196f19a7f4d3fd043145dbe4911/500x500-000000-80-0-0.jpg",
+    "avatar": "https://cdn-images.dzcdn.net/images/artist/9fd80b648dfc430d469041f9cb04fc63/500x500-000000-80-0-0.jpg",
     "neteaseId": "52574150"
   },
   {
@@ -2563,7 +2563,7 @@
       }
     },
     "artistAppleUrl": "https://music.apple.com/kr/artist/sion/1410596394?uo=4",
-    "avatar": "https://cdn-images.dzcdn.net/images/artist/f3bbbaf2bfb29753f2ebbc65c376d9dd/500x500-000000-80-0-0.jpg",
+    "avatar": "https://cdn-images.dzcdn.net/images/artist/a4fdaae9fd114b4ce57a1c7bbc42f108/500x500-000000-80-0-0.jpg",
     "neteaseId": "837022"
   },
   {
@@ -3287,7 +3287,7 @@
     meta: {
       edition: "VOL. 02",
       window: "不限年份",
-      updated: "2026-12-31",
+      updated: "2027-01-01",
       curatedCount: ARTISTS.length,
       focus: "UDG / UG"
     },

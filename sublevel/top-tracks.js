@@ -558,7 +558,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1421528750",
       "source": "netease",
       "neteaseId": "1421528750",
-      "neteasePop": 15,
+      "neteasePop": 10,
       "artistName": "GhostModeEnt, SOWUT"
     },
     {
@@ -798,7 +798,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3324385951",
       "source": "netease",
       "neteaseId": "3324385951",
-      "neteasePop": 35,
+      "neteasePop": 40,
       "artistName": "YoungQueenz, N.O.L.Y"
     },
     {
@@ -870,7 +870,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=2099924425",
       "source": "netease",
       "neteaseId": "2099924425",
-      "neteasePop": 10,
+      "neteasePop": 15,
       "artistName": "Crush, 김심야"
     },
     {
@@ -998,7 +998,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1436940465",
       "source": "netease",
       "neteaseId": "1436940465",
-      "neteasePop": 70,
+      "neteasePop": 75,
       "artistName": "Code Kunst, Loopy, Jvcki Wai"
     },
     {
@@ -1012,7 +1012,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=531051966",
       "source": "netease",
       "neteaseId": "531051966",
-      "neteasePop": 70,
+      "neteasePop": 75,
       "artistName": "Kid Milli, Jvcki Wai, Swings"
     },
     {
@@ -1172,6 +1172,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "George, CHOILB"
     },
     {
+      "title": "바다 (Prod. 기리보이)",
+      "album": "쇼미더머니 8 Episode 2",
+      "year": "2026",
+      "durationMs": 228288,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=1388120271",
+      "source": "netease",
+      "neteaseId": "1388120271",
+      "neteasePop": 20,
+      "artistName": "Woodie Gochild, CHOILB, BIG Naughty, YANGHONGWON, Chillin Homie, Giriboy"
+    },
+    {
       "title": "foff (feat. CHOILB)",
       "album": "OZ Land",
       "year": "2026",
@@ -1200,20 +1214,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Young K, CHOILB"
     },
     {
-      "title": "바다 (Prod. 기리보이)",
-      "album": "쇼미더머니 8 Episode 2",
-      "year": "2026",
-      "durationMs": 228288,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=1388120271",
-      "source": "netease",
-      "neteaseId": "1388120271",
-      "neteasePop": 15,
-      "artistName": "Woodie Gochild, CHOILB, BIG Naughty, YANGHONGWON, Chillin Homie, Giriboy"
-    },
-    {
       "title": "독립음악",
       "album": "독립음악",
       "year": "2026",
@@ -1238,7 +1238,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1391208896",
       "source": "netease",
       "neteaseId": "1391208896",
-      "neteasePop": 10,
+      "neteasePop": 15,
       "artistName": "CHOILB, 金昇旻, George"
     }
   ],
@@ -1438,7 +1438,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=2064044130",
       "source": "netease",
       "neteaseId": "2064044130",
-      "neteasePop": 15,
+      "neteasePop": 10,
       "artistName": "kZm, JUMADIBA, ralph"
     },
     {
@@ -1750,7 +1750,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1343427175",
       "source": "netease",
       "neteaseId": "1343427175",
-      "neteasePop": 20,
+      "neteasePop": 15,
       "artistName": "Clipping."
     },
     {
@@ -1964,7 +1964,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3339933967",
       "source": "netease",
       "neteaseId": "3339933967",
-      "neteasePop": 35,
+      "neteasePop": 30,
       "artistName": "By Storm, Injury Reserve"
     },
     {
@@ -2048,7 +2048,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3339933968",
       "source": "netease",
       "neteaseId": "3339933968",
-      "neteasePop": 15,
+      "neteasePop": 20,
       "artistName": "By Storm, Injury Reserve"
     },
     {
@@ -2062,7 +2062,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3339933970",
       "source": "netease",
       "neteaseId": "3339933970",
-      "neteasePop": 15,
+      "neteasePop": 20,
       "artistName": "By Storm, Injury Reserve"
     },
     {
@@ -2076,7 +2076,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3339934790",
       "source": "netease",
       "neteaseId": "3339934790",
-      "neteasePop": 15,
+      "neteasePop": 20,
       "artistName": "By Storm, Injury Reserve, Billy Woods"
     },
     {
@@ -2730,7 +2730,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3674840315",
       "source": "netease",
       "neteaseId": "3674840315",
-      "neteasePop": 20,
+      "neteasePop": 25,
       "artistName": "Kisso Cotty, raysen"
     },
     {
@@ -2858,7 +2858,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3439417339",
       "source": "netease",
       "neteaseId": "3439417339",
-      "neteasePop": 15,
+      "neteasePop": 10,
       "artistName": "Vovo Weng"
     },
     {
@@ -3198,7 +3198,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3351726646",
       "source": "netease",
       "neteaseId": "3351726646",
-      "neteasePop": 40,
+      "neteasePop": 35,
       "artistName": "yeil"
     },
     {
@@ -3216,18 +3216,18 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "markisa, yeil"
     },
     {
-      "title": "heart pop",
-      "album": "heart pop",
+      "title": "again",
+      "album": "again",
       "year": "2026",
-      "durationMs": 123510,
+      "durationMs": 132051,
       "previewUrl": null,
       "artwork": null,
       "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3351727932",
+      "externalUrl": "https://music.163.com/song?id=3473731020",
       "source": "netease",
-      "neteaseId": "3351727932",
+      "neteaseId": "3473731020",
       "neteasePop": 35,
-      "artistName": "Swetty, yeil"
+      "artistName": "yeil"
     }
   ],
   "0siggy": [
@@ -3242,7 +3242,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3424481821",
       "source": "netease",
       "neteaseId": "3424481821",
-      "neteasePop": 40,
+      "neteasePop": 35,
       "artistName": "0siggy, JMIN, Molly Yam"
     },
     {
@@ -3270,7 +3270,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3426129868",
       "source": "netease",
       "neteaseId": "3426129868",
-      "neteasePop": 10,
+      "neteasePop": 15,
       "artistName": "0siggy, Fresh Air, Rei"
     },
     {
@@ -3624,7 +3624,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=2750133186",
       "source": "netease",
       "neteaseId": "2750133186",
-      "neteasePop": 70,
+      "neteasePop": 65,
       "artistName": "DARK9COMMUNITY 暗夜社区, Chalky Wong, FANVY"
     },
     {
@@ -3652,7 +3652,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=2750129101",
       "source": "netease",
       "neteaseId": "2750129101",
-      "neteasePop": 65,
+      "neteasePop": 60,
       "artistName": "DARK9COMMUNITY 暗夜社区, FANVY, Omega, Arthurnevawakes"
     }
   ],
@@ -4036,7 +4036,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=2074000481",
       "source": "netease",
       "neteaseId": "2074000481",
-      "neteasePop": 75,
+      "neteasePop": 70,
       "artistName": "Devstacks"
     },
     {
@@ -4064,7 +4064,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3375560750",
       "source": "netease",
       "neteaseId": "3375560750",
-      "neteasePop": 65,
+      "neteasePop": 70,
       "artistName": "Devstacks"
     },
     {
@@ -4946,7 +4946,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3371144943",
       "source": "netease",
       "neteaseId": "3371144943",
-      "neteasePop": 15,
+      "neteasePop": 20,
       "artistName": "ANANTA"
     },
     {
@@ -5130,7 +5130,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1434046302",
       "source": "netease",
       "neteaseId": "1434046302",
-      "neteasePop": 35,
+      "neteasePop": 40,
       "artistName": "mitsu, crusifye"
     },
     {
@@ -5400,7 +5400,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3454651388",
       "source": "netease",
       "neteaseId": "3454651388",
-      "neteasePop": 40,
+      "neteasePop": 35,
       "artistName": "Kianna, Ludio, Yvnlazy, Siero, octopus nakamura, ksbi, Letsu, ggslayer, twocupshawty"
     },
     {
@@ -5470,7 +5470,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3315320370",
       "source": "netease",
       "neteaseId": "3315320370",
-      "neteasePop": 20,
+      "neteasePop": 15,
       "artistName": "Kianna, Ludio"
     },
     {
@@ -5616,20 +5616,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "kegøn, Yvnlazy, Kianna"
     },
     {
-      "title": "Me and Myself",
-      "album": "Re:import",
-      "year": "2026",
-      "durationMs": 109523,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3374928504",
-      "source": "netease",
-      "neteaseId": "3374928504",
-      "neteasePop": 45,
-      "artistName": "Yvnlazy"
-    },
-    {
       "title": "I'm done gave y my all",
       "album": "切望、その先",
       "year": "2026",
@@ -5640,8 +5626,22 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=2719989454",
       "source": "netease",
       "neteaseId": "2719989454",
-      "neteasePop": 40,
+      "neteasePop": 45,
       "artistName": "Yvnlazy, nxne"
+    },
+    {
+      "title": "Me and Myself",
+      "album": "Re:import",
+      "year": "2026",
+      "durationMs": 109523,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3374928504",
+      "source": "netease",
+      "neteaseId": "3374928504",
+      "neteasePop": 40,
+      "artistName": "Yvnlazy"
     }
   ],
   "esdeekid": [
@@ -6336,7 +6336,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3452886560",
       "source": "netease",
       "neteaseId": "3452886560",
-      "neteasePop": 90,
+      "neteasePop": 95,
       "artistName": "Arthurnevawakes"
     },
     {
@@ -7302,7 +7302,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=2020017791",
       "source": "netease",
       "neteaseId": "2020017791",
-      "neteasePop": 75,
+      "neteasePop": 70,
       "artistName": "Skyte"
     },
     {
@@ -7586,7 +7586,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3422143267",
       "source": "netease",
       "neteaseId": "3422143267",
-      "neteasePop": 85,
+      "neteasePop": 80,
       "artistName": "Lucy Bedroque"
     },
     {
