@@ -210,7 +210,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3317659946",
       "source": "netease",
       "neteaseId": "3317659946",
-      "neteasePop": 95,
+      "neteasePop": 90,
       "artistName": "Yaka"
     },
     {
@@ -548,6 +548,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "ØNE J, SOWUT"
     },
     {
+      "title": "wutever Pt. 2",
+      "album": "wutever Pt. 2",
+      "year": "2026",
+      "durationMs": 200000,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3399323578",
+      "source": "netease",
+      "neteaseId": "3399323578",
+      "neteasePop": 15,
+      "artistName": "SOWUT"
+    },
+    {
       "title": "怡君 1G",
       "album": "Ghost Mode",
       "year": "2026",
@@ -658,20 +672,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "1342592224",
       "neteasePop": 10,
       "artistName": "莫宰羊, SOWUT, 三小湯"
-    },
-    {
-      "title": "RING RING",
-      "album": "龙虎门 RAP N' ROLL - Vol.01",
-      "year": "2026",
-      "durationMs": 186000,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=1318504433",
-      "source": "netease",
-      "neteaseId": "1318504433",
-      "neteasePop": 10,
-      "artistName": "SOWUT, Angry Youth"
     }
   ],
   "noly": [
@@ -742,7 +742,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3324385950",
       "source": "netease",
       "neteaseId": "3324385950",
-      "neteasePop": 50,
+      "neteasePop": 55,
       "artistName": "YoungQueenz, N.O.L.Y, Floyd Cheung, LOOTA"
     },
     {
@@ -812,7 +812,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1873679856",
       "source": "netease",
       "neteaseId": "1873679856",
-      "neteasePop": 30,
+      "neteasePop": 35,
       "artistName": "N.O.L.Y, YoungQueenz"
     }
   ],
@@ -870,7 +870,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=2099924425",
       "source": "netease",
       "neteaseId": "2099924425",
-      "neteasePop": 15,
+      "neteasePop": 10,
       "artistName": "Crush, 김심야"
     },
     {
@@ -998,7 +998,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1436940465",
       "source": "netease",
       "neteaseId": "1436940465",
-      "neteasePop": 75,
+      "neteasePop": 70,
       "artistName": "Code Kunst, Loopy, Jvcki Wai"
     },
     {
@@ -1012,7 +1012,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=531051966",
       "source": "netease",
       "neteaseId": "531051966",
-      "neteasePop": 75,
+      "neteasePop": 70,
       "artistName": "Kid Milli, Jvcki Wai, Swings"
     },
     {
@@ -1040,7 +1040,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1347468541",
       "source": "netease",
       "neteaseId": "1347468541",
-      "neteasePop": 55,
+      "neteasePop": 60,
       "artistName": "Giriboy, NO:EL, Black Nut, YANGHONGWON, Osshun Gum, YUNHWAY, JUSTHIS, Jvcki Wai, Kid Milli, HAN YO HAN, Swings"
     },
     {
@@ -1096,7 +1096,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=574919867",
       "source": "netease",
       "neteaseId": "574919867",
-      "neteasePop": 45,
+      "neteasePop": 40,
       "artistName": "JUSTHIS, Jvcki Wai, Kid Milli, YANGHONGWON"
     }
   ],
@@ -1116,20 +1116,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Giriboy, CHOILB"
     },
     {
-      "title": "멍 (With 최엘비)",
-      "album": "H.",
-      "year": "2026",
-      "durationMs": 129500,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3463645081",
-      "source": "netease",
-      "neteaseId": "3463645081",
-      "neteasePop": 25,
-      "artistName": "HYOI, CHOILB"
-    },
-    {
       "title": "vv 2",
       "album": "땡큐",
       "year": "2026",
@@ -1142,6 +1128,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "1335953010",
       "neteasePop": 25,
       "artistName": "Giriboy, Kid Milli, CHOILB, 金昇旻, jiwoo"
+    },
+    {
+      "title": "멍 (With 최엘비)",
+      "album": "H.",
+      "year": "2026",
+      "durationMs": 129500,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3463645081",
+      "source": "netease",
+      "neteaseId": "3463645081",
+      "neteasePop": 25,
+      "artistName": "HYOI, CHOILB"
     },
     {
       "title": "YSL",
@@ -1182,7 +1182,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1388120271",
       "source": "netease",
       "neteaseId": "1388120271",
-      "neteasePop": 20,
+      "neteasePop": 15,
       "artistName": "Woodie Gochild, CHOILB, BIG Naughty, YANGHONGWON, Chillin Homie, Giriboy"
     },
     {
@@ -1300,20 +1300,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Tohji, Mechatok"
     },
     {
-      "title": "jenga",
-      "album": "zero-two",
-      "year": "2026",
-      "durationMs": 134473,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=2700098155",
-      "source": "netease",
-      "neteaseId": "2700098155",
-      "neteasePop": 25,
-      "artistName": "Tohji"
-    },
-    {
       "title": "Super Ocean Man",
       "album": "t-mix",
       "year": "2026",
@@ -1328,6 +1314,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Tohji, BANVOX"
     },
     {
+      "title": "jenga",
+      "album": "zero-two",
+      "year": "2026",
+      "durationMs": 134473,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=2700098155",
+      "source": "netease",
+      "neteaseId": "2700098155",
+      "neteasePop": 25,
+      "artistName": "Tohji"
+    },
+    {
       "title": "Phenomeno",
       "album": "Phenomeno",
       "year": "2026",
@@ -1338,7 +1338,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=2136787668",
       "source": "netease",
       "neteaseId": "2136787668",
-      "neteasePop": 25,
+      "neteasePop": 20,
       "artistName": "Tohji"
     },
     {
@@ -1400,20 +1400,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "kZm, 野田洋次郎"
     },
     {
-      "title": "今夜はブギー・バック nice vocal × 水星",
-      "album": "今夜はブギー・バック nice vocal × 水星",
-      "year": "2026",
-      "durationMs": 132240,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=1924844243",
-      "source": "netease",
-      "neteaseId": "1924844243",
-      "neteasePop": 25,
-      "artistName": "kZm, 佐藤千亜妃"
-    },
-    {
       "title": "both",
       "album": "ARIAGAIN - EP",
       "year": "2026",
@@ -1428,6 +1414,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "LISACHRIS, Bim, kZm"
     },
     {
+      "title": "今夜はブギー・バック nice vocal × 水星",
+      "album": "今夜はブギー・バック nice vocal × 水星",
+      "year": "2026",
+      "durationMs": 132240,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=1924844243",
+      "source": "netease",
+      "neteaseId": "1924844243",
+      "neteasePop": 25,
+      "artistName": "kZm, 佐藤千亜妃"
+    },
+    {
       "title": "DOSHABURI (feat. JUMADIBA & ralph) [Remix]",
       "album": "DOSHABURI (Remix)",
       "year": "2026",
@@ -1438,22 +1438,8 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=2064044130",
       "source": "netease",
       "neteaseId": "2064044130",
-      "neteasePop": 10,
+      "neteasePop": 15,
       "artistName": "kZm, JUMADIBA, ralph"
-    },
-    {
-      "title": "U Are My Paradise",
-      "album": "U Are My Paradise",
-      "year": "2026",
-      "durationMs": 195659,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=2103993946",
-      "source": "netease",
-      "neteaseId": "2103993946",
-      "neteasePop": 10,
-      "artistName": "kZm"
     },
     {
       "title": "KILL IT EYDEY",
@@ -1524,6 +1510,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "1413200302",
       "neteasePop": 10,
       "artistName": "PETZ, Gab3, kZm"
+    },
+    {
+      "title": "Fallin' feat. kZm",
+      "album": "COSMOS",
+      "year": "2026",
+      "durationMs": 184320,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=1413201099",
+      "source": "netease",
+      "neteaseId": "1413201099",
+      "neteasePop": 10,
+      "artistName": "PETZ, kZm"
     }
   ],
   "lil-soft-tennis": [
@@ -1740,20 +1740,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Cocc Pistol Cree, Clipping."
     },
     {
-      "title": "Wriggle",
-      "album": "Wriggle (Expanded)",
-      "year": "2026",
-      "durationMs": 244140,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=1343427175",
-      "source": "netease",
-      "neteaseId": "1343427175",
-      "neteasePop": 15,
-      "artistName": "Clipping."
-    },
-    {
       "title": "Say the Name",
       "album": "Visions of Bodies Being Burned",
       "year": "2026",
@@ -1764,7 +1750,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1489496844",
       "source": "netease",
       "neteaseId": "1489496844",
-      "neteasePop": 15,
+      "neteasePop": 20,
       "artistName": "Clipping."
     },
     {
@@ -1778,8 +1764,22 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1489499241",
       "source": "netease",
       "neteaseId": "1489499241",
-      "neteasePop": 15,
+      "neteasePop": 20,
       "artistName": "Clipping., Michael Esposito"
+    },
+    {
+      "title": "Wriggle",
+      "album": "Wriggle (Expanded)",
+      "year": "2026",
+      "durationMs": 244140,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=1343427175",
+      "source": "netease",
+      "neteaseId": "1343427175",
+      "neteasePop": 15,
+      "artistName": "Clipping."
     },
     {
       "title": "'96 Neve Campbell",
@@ -1796,18 +1796,18 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Clipping., Cam & China"
     },
     {
-      "title": "Keep Pushing",
-      "album": "Dead Channel Sky",
+      "title": "La Mala Ordina",
+      "album": "There Existed an Addiction to Blood",
       "year": "2026",
-      "durationMs": 226777,
+      "durationMs": 346200,
       "previewUrl": null,
       "artwork": null,
       "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=2683245080",
+      "externalUrl": "https://music.163.com/song?id=1397614062",
       "source": "netease",
-      "neteaseId": "2683245080",
-      "neteasePop": 10,
-      "artistName": "Clipping., Daveed Diggs, Jonathan Snipes, William Hutson"
+      "neteaseId": "1397614062",
+      "neteasePop": 15,
+      "artistName": "Clipping., The Rita, Elcamino, Benny the Butcher"
     }
   ],
   "backxwash": [
@@ -2038,20 +2038,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "By Storm, Injury Reserve"
     },
     {
-      "title": "Grapefruit",
-      "album": "My Ghosts Go Ghost",
-      "year": "2026",
-      "durationMs": 260869,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3339933968",
-      "source": "netease",
-      "neteaseId": "3339933968",
-      "neteasePop": 20,
-      "artistName": "By Storm, Injury Reserve"
-    },
-    {
       "title": "Zig Zag",
       "album": "My Ghosts Go Ghost",
       "year": "2025",
@@ -2066,6 +2052,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "By Storm, Injury Reserve"
     },
     {
+      "title": "Grapefruit",
+      "album": "My Ghosts Go Ghost",
+      "year": "2026",
+      "durationMs": 260869,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3339933968",
+      "source": "netease",
+      "neteaseId": "3339933968",
+      "neteasePop": 15,
+      "artistName": "By Storm, Injury Reserve"
+    },
+    {
       "title": "Best Interest",
       "album": "My Ghosts Go Ghost",
       "year": "2026",
@@ -2076,7 +2076,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3339934790",
       "source": "netease",
       "neteaseId": "3339934790",
-      "neteasePop": 20,
+      "neteasePop": 15,
       "artistName": "By Storm, Injury Reserve, Billy Woods"
     },
     {
@@ -2648,16 +2648,16 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "地下少女樂隊"
     },
     {
-      "title": "香港早晨 rikkionline.official (prod.kashsaki)",
+      "title": "xxxx Tomori Rackz ft. kashsaki (prod. kashsaki)",
       "album": "地下少女樂隊Mixtape1",
       "year": "2026",
-      "durationMs": 142902,
+      "durationMs": 175613,
       "previewUrl": null,
       "artwork": null,
       "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3451457591",
+      "externalUrl": "https://music.163.com/song?id=3451456497",
       "source": "netease",
-      "neteaseId": "3451457591",
+      "neteaseId": "3451456497",
       "neteasePop": 65,
       "artistName": "地下少女樂隊"
     }
@@ -2676,6 +2676,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "3446397360",
       "neteasePop": 25,
       "artistName": "Kisso Cotty, angelicxmei"
+    },
+    {
+      "title": "ocean",
+      "album": "ocean",
+      "year": "2026",
+      "durationMs": 118613,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3674840315",
+      "source": "netease",
+      "neteaseId": "3674840315",
+      "neteasePop": 25,
+      "artistName": "Kisso Cotty, raysen"
     },
     {
       "title": "no reason ft.vin0",
@@ -2702,7 +2716,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3446398194",
       "source": "netease",
       "neteaseId": "3446398194",
-      "neteasePop": 25,
+      "neteasePop": 20,
       "artistName": "Kisso Cotty, alyorra"
     },
     {
@@ -2716,22 +2730,8 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3319930446",
       "source": "netease",
       "neteaseId": "3319930446",
-      "neteasePop": 25,
+      "neteasePop": 20,
       "artistName": "Kisso Cotty, Yung Frendi"
-    },
-    {
-      "title": "ocean",
-      "album": "ocean",
-      "year": "2026",
-      "durationMs": 118613,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3674840315",
-      "source": "netease",
-      "neteaseId": "3674840315",
-      "neteasePop": 25,
-      "artistName": "Kisso Cotty, raysen"
     },
     {
       "title": "Like a wind",
@@ -2762,20 +2762,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Kisso Cotty"
     },
     {
-      "title": "Never Exist ft.alyorra",
-      "album": "Melted Summer Dream",
-      "year": "2026",
-      "durationMs": 126000,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3446398193",
-      "source": "netease",
-      "neteaseId": "3446398193",
-      "neteasePop": 15,
-      "artistName": "Kisso Cotty, alyorra"
-    },
-    {
       "title": "Right now ft.Munzi",
       "album": "Bleeding Teeth",
       "year": "2026",
@@ -2802,6 +2788,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "3446397357",
       "neteasePop": 15,
       "artistName": "Kisso Cotty"
+    },
+    {
+      "title": "Never Exist ft.alyorra",
+      "album": "Melted Summer Dream",
+      "year": "2026",
+      "durationMs": 126000,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3446398193",
+      "source": "netease",
+      "neteaseId": "3446398193",
+      "neteasePop": 15,
+      "artistName": "Kisso Cotty, alyorra"
     }
   ],
   "vovo-weng": [
@@ -2844,7 +2844,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3439417343",
       "source": "netease",
       "neteaseId": "3439417343",
-      "neteasePop": 15,
+      "neteasePop": 10,
       "artistName": "Vovo Weng"
     },
     {
@@ -3018,6 +3018,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Chilloud"
     },
     {
+      "title": "KiraKiraKira!! (feat. chilloud)",
+      "album": "Rosie",
+      "year": "2026",
+      "durationMs": 183254,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3474642663",
+      "source": "netease",
+      "neteaseId": "3474642663",
+      "neteasePop": 15,
+      "artistName": "velvetroach, Chilloud"
+    },
+    {
       "title": "Baby I’m So Toxic (feat. Chilloud)",
       "album": "KR EP",
       "year": "2026",
@@ -3046,34 +3060,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Chilloud"
     },
     {
-      "title": "immortal",
-      "album": "생각지우기 unthink",
-      "year": "2026",
-      "durationMs": 156211,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3369766091",
-      "source": "netease",
-      "neteaseId": "3369766091",
-      "neteasePop": 15,
-      "artistName": "Chilloud"
-    },
-    {
-      "title": "다시 (inst.)",
-      "album": "생각지우기 unthink",
-      "year": "2026",
-      "durationMs": 169055,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3369766094",
-      "source": "netease",
-      "neteaseId": "3369766094",
-      "neteasePop": 15,
-      "artistName": "Chilloud"
-    },
-    {
       "title": "SHUT UP",
       "album": "생각지우기 unthink",
       "year": "2026",
@@ -3084,6 +3070,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3369765678",
       "source": "netease",
       "neteaseId": "3369765678",
+      "neteasePop": 15,
+      "artistName": "Chilloud"
+    },
+    {
+      "title": "immortal",
+      "album": "생각지우기 unthink",
+      "year": "2026",
+      "durationMs": 156211,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3369766091",
+      "source": "netease",
+      "neteaseId": "3369766091",
       "neteasePop": 15,
       "artistName": "Chilloud"
     }
@@ -3128,7 +3128,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3351727931",
       "source": "netease",
       "neteaseId": "3351727931",
-      "neteasePop": 65,
+      "neteasePop": 60,
       "artistName": "yeil, Lilniina"
     },
     {
@@ -3198,7 +3198,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3351726646",
       "source": "netease",
       "neteaseId": "3351726646",
-      "neteasePop": 35,
+      "neteasePop": 40,
       "artistName": "yeil"
     },
     {
@@ -3486,20 +3486,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "skiboyvv"
     },
     {
-      "title": "超玩会boy remix",
-      "album": "超玩会",
-      "year": "2026",
-      "durationMs": 126040,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=2634036314",
-      "source": "netease",
-      "neteaseId": "2634036314",
-      "neteasePop": 100,
-      "artistName": "skiboyvv"
-    },
-    {
       "title": "波形 (ft. skiboyvv)",
       "album": "波形",
       "year": "2026",
@@ -3512,6 +3498,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "3678242343",
       "neteasePop": 100,
       "artistName": "ATM Hanson, skiboyvv"
+    },
+    {
+      "title": "超玩会boy remix",
+      "album": "超玩会",
+      "year": "2026",
+      "durationMs": 126040,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=2634036314",
+      "source": "netease",
+      "neteaseId": "2634036314",
+      "neteasePop": 100,
+      "artistName": "skiboyvv"
     }
   ],
   "dark9community": [
@@ -3614,20 +3614,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "DARK9COMMUNITY 暗夜社区, FANVY, Arthurnevawakes"
     },
     {
-      "title": "我的弹孔鞋",
-      "album": "D9 Ⅱ",
-      "year": "2026",
-      "durationMs": 152192,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=2750133186",
-      "source": "netease",
-      "neteaseId": "2750133186",
-      "neteasePop": 65,
-      "artistName": "DARK9COMMUNITY 暗夜社区, Chalky Wong, FANVY"
-    },
-    {
       "title": "Super Saiyan.d9c",
       "album": "D9",
       "year": "2024",
@@ -3642,18 +3628,32 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "DARK9COMMUNITY 暗夜社区, Arthurnevawakes, 5IVE5IVE, Omega"
     },
     {
-      "title": "WASSUP",
+      "title": "我的弹孔鞋",
       "album": "D9 Ⅱ",
       "year": "2026",
-      "durationMs": 154675,
+      "durationMs": 152192,
       "previewUrl": null,
       "artwork": null,
       "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=2750129101",
+      "externalUrl": "https://music.163.com/song?id=2750133186",
       "source": "netease",
-      "neteaseId": "2750129101",
+      "neteaseId": "2750133186",
+      "neteasePop": 65,
+      "artistName": "DARK9COMMUNITY 暗夜社区, Chalky Wong, FANVY"
+    },
+    {
+      "title": "Popping 9.d9c",
+      "album": "D9",
+      "year": "2026",
+      "durationMs": 200516,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=2123158342",
+      "source": "netease",
+      "neteaseId": "2123158342",
       "neteasePop": 60,
-      "artistName": "DARK9COMMUNITY 暗夜社区, FANVY, Omega, Arthurnevawakes"
+      "artistName": "DARK9COMMUNITY 暗夜社区, Arthurnevawakes, 5IVE5IVE"
     }
   ],
   "billionhappy": [
@@ -4646,7 +4646,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3330658193",
       "source": "netease",
       "neteaseId": "3330658193",
-      "neteasePop": 75,
+      "neteasePop": 80,
       "artistName": "IsolYves, Lan"
     }
   ],
@@ -4906,20 +4906,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "周乘羽, 卡力老虎"
     },
     {
-      "title": "球总会进的",
-      "album": "商业与玩法",
-      "year": "2026",
-      "durationMs": 178250,
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/0c/74/5c0c74a2-8eda-ee50-510b-4ede978570ad/mzaf_14813813026495494745.plus.aac.p.m4a",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/10/af/2a10af01-3540-c20f-760c-6b3e1b0d7fc6/26UM1IM21659.rgb.jpg/100x100bb.jpg",
-      "appleUrl": "https://music.apple.com/us/album/%E7%90%83%E6%80%BB%E4%BC%9A%E8%BF%9B%E7%9A%84/6815120849?i=6815121131&uo=4",
-      "externalUrl": "https://music.163.com/song?id=3440172364",
-      "source": "netease",
-      "neteaseId": "3440172364",
-      "neteasePop": 100,
-      "artistName": "周乘羽, 卡力老虎"
-    },
-    {
       "title": "乐色音乐",
       "album": "商业与玩法",
       "year": "2026",
@@ -4930,6 +4916,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3440172852",
       "source": "netease",
       "neteaseId": "3440172852",
+      "neteasePop": 100,
+      "artistName": "周乘羽, 卡力老虎"
+    },
+    {
+      "title": "球总会进的",
+      "album": "商业与玩法",
+      "year": "2026",
+      "durationMs": 178250,
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/0c/74/5c0c74a2-8eda-ee50-510b-4ede978570ad/mzaf_14813813026495494745.plus.aac.p.m4a",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/10/af/2a10af01-3540-c20f-760c-6b3e1b0d7fc6/26UM1IM21659.rgb.jpg/100x100bb.jpg",
+      "appleUrl": "https://music.apple.com/us/album/%E7%90%83%E6%80%BB%E4%BC%9A%E8%BF%9B%E7%9A%84/6815120849?i=6815121131&uo=4",
+      "externalUrl": "https://music.163.com/song?id=3440172364",
+      "source": "netease",
+      "neteaseId": "3440172364",
       "neteasePop": 100,
       "artistName": "周乘羽, 卡力老虎"
     }
@@ -4946,7 +4946,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3371144943",
       "source": "netease",
       "neteaseId": "3371144943",
-      "neteasePop": 20,
+      "neteasePop": 15,
       "artistName": "ANANTA"
     },
     {
@@ -5144,7 +5144,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=1409949718",
       "source": "netease",
       "neteaseId": "1409949718",
-      "neteasePop": 35,
+      "neteasePop": 40,
       "artistName": "mitsu"
     },
     {
@@ -5176,20 +5176,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "yokujin, mitsu"
     },
     {
-      "title": "Eternal Convict (永遠の)",
-      "album": "Eternal Convict (永遠の)",
-      "year": "2026",
-      "durationMs": 154168,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=1428728324",
-      "source": "netease",
-      "neteaseId": "1428728324",
-      "neteasePop": 15,
-      "artistName": "mitsu, crusifye"
-    },
-    {
       "title": "Angel In Disguise",
       "album": "when the spring comes.",
       "year": "2026",
@@ -5202,6 +5188,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "1442259310",
       "neteasePop": 15,
       "artistName": "KILLGHOUL, mitsu, Victxr"
+    },
+    {
+      "title": "Eternal Convict (永遠の)",
+      "album": "Eternal Convict (永遠の)",
+      "year": "2026",
+      "durationMs": 154168,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=1428728324",
+      "source": "netease",
+      "neteaseId": "1428728324",
+      "neteasePop": 15,
+      "artistName": "mitsu, crusifye"
     },
     {
       "title": "ICN2HKG",
@@ -5230,7 +5230,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=2683158732",
       "source": "netease",
       "neteaseId": "2683158732",
-      "neteasePop": 20,
+      "neteasePop": 15,
       "artistName": "Mashh, sei, glorytold"
     },
     {
@@ -5318,20 +5318,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "sei"
     },
     {
-      "title": "Pregabalin (feat. sei & mitsu)",
-      "album": "Submit Evidence",
-      "year": "2026",
-      "durationMs": 141200,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3453268138",
-      "source": "netease",
-      "neteaseId": "3453268138",
-      "neteasePop": 10,
-      "artistName": "KARAIKA, sei, mitsu"
-    },
-    {
       "title": "NPC (feat. sei)",
       "album": "Submit Evidence",
       "year": "2026",
@@ -5358,6 +5344,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "3453268144",
       "neteasePop": 10,
       "artistName": "KARAIKA, sei"
+    },
+    {
+      "title": "それでいいよ",
+      "album": "それでいいよ",
+      "year": "2026",
+      "durationMs": 199480,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3466347714",
+      "source": "netease",
+      "neteaseId": "3466347714",
+      "neteasePop": 5,
+      "artistName": "sei"
     }
   ],
   "kianna": [
@@ -5400,22 +5400,8 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3454651388",
       "source": "netease",
       "neteaseId": "3454651388",
-      "neteasePop": 35,
+      "neteasePop": 40,
       "artistName": "Kianna, Ludio, Yvnlazy, Siero, octopus nakamura, ksbi, Letsu, ggslayer, twocupshawty"
-    },
-    {
-      "title": "7-11",
-      "album": "Kiannacore 3",
-      "year": "2025",
-      "durationMs": 156000,
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/66/cb/f466cb7e-e985-a23b-4a4d-2b1d3447623b/mzaf_3990998045421109842.plus.aac.p.m4a",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/73/b2/2873b2b2-3e49-b252-f735-a3f653b959c1/4550713476952_cover.jpg/100x100bb.jpg",
-      "appleUrl": "https://music.apple.com/us/album/7-11-feat-asstoro/1869129296?i=1869129491&uo=4",
-      "externalUrl": "https://music.163.com/song?id=3315320372",
-      "source": "netease",
-      "neteaseId": "3315320372",
-      "neteasePop": 25,
-      "artistName": "Kianna, Asstoro"
     },
     {
       "title": "Newgen",
@@ -5430,6 +5416,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "3383617974",
       "neteasePop": 25,
       "artistName": "Yvnlazy, Kianna"
+    },
+    {
+      "title": "7-11",
+      "album": "Kiannacore 3",
+      "year": "2025",
+      "durationMs": 156000,
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/66/cb/f466cb7e-e985-a23b-4a4d-2b1d3447623b/mzaf_3990998045421109842.plus.aac.p.m4a",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/73/b2/2873b2b2-3e49-b252-f735-a3f653b959c1/4550713476952_cover.jpg/100x100bb.jpg",
+      "appleUrl": "https://music.apple.com/us/album/7-11-feat-asstoro/1869129296?i=1869129491&uo=4",
+      "externalUrl": "https://music.163.com/song?id=3315320372",
+      "source": "netease",
+      "neteaseId": "3315320372",
+      "neteasePop": 25,
+      "artistName": "Kianna, Asstoro"
     },
     {
       "title": "Spectrum",
@@ -5626,7 +5626,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=2719989454",
       "source": "netease",
       "neteaseId": "2719989454",
-      "neteasePop": 45,
+      "neteasePop": 40,
       "artistName": "Yvnlazy, nxne"
     },
     {
@@ -6014,6 +6014,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "MoFly"
     },
     {
+      "title": "do it mysellv",
+      "album": "未定义世代",
+      "year": "2026",
+      "durationMs": 200516,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3440165223",
+      "source": "netease",
+      "neteaseId": "3440165223",
+      "neteasePop": 85,
+      "artistName": "MoFly"
+    },
+    {
       "title": "FELONY!!! 重罪!!!",
       "album": "植物神经紊乱",
       "year": "2026",
@@ -6053,20 +6067,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "source": "netease",
       "neteaseId": "3347510270",
       "neteasePop": 80,
-      "artistName": "MoFly"
-    },
-    {
-      "title": "right.",
-      "album": "MONSTER",
-      "year": "2026",
-      "durationMs": 142980,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3449234300",
-      "source": "netease",
-      "neteaseId": "3449234300",
-      "neteasePop": 75,
       "artistName": "MoFly"
     }
   ],
@@ -6312,20 +6312,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "Arthurnevawakes"
     },
     {
-      "title": "冷",
-      "album": "D9 Ⅱ",
-      "year": "2026",
-      "durationMs": 161032,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=2750133189",
-      "source": "netease",
-      "neteaseId": "2750133189",
-      "neteasePop": 95,
-      "artistName": "DARK9COMMUNITY 暗夜社区, Arthurnevawakes"
-    },
-    {
       "title": "谢谢",
       "album": "Party's Over",
       "year": "2026",
@@ -6338,6 +6324,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "3452886560",
       "neteasePop": 95,
       "artistName": "Arthurnevawakes"
+    },
+    {
+      "title": "冷",
+      "album": "D9 Ⅱ",
+      "year": "2026",
+      "durationMs": 161032,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=2750133189",
+      "source": "netease",
+      "neteaseId": "2750133189",
+      "neteasePop": 95,
+      "artistName": "DARK9COMMUNITY 暗夜社区, Arthurnevawakes"
     },
     {
       "title": "败家思维",
@@ -6540,20 +6540,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "狂兆北, 老子阿强"
     },
     {
-      "title": "患者",
-      "album": "款式",
-      "year": "2026",
-      "durationMs": 103741,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=1877316644",
-      "source": "netease",
-      "neteaseId": "1877316644",
-      "neteasePop": 90,
-      "artistName": "狂兆北, Barker888"
-    },
-    {
       "title": "Thailand",
       "album": "狂爱热气象",
       "year": "2026",
@@ -6566,6 +6552,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "2669759157",
       "neteasePop": 90,
       "artistName": "狂兆北, Alexxx"
+    },
+    {
+      "title": "患者",
+      "album": "款式",
+      "year": "2026",
+      "durationMs": 103741,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=1877316644",
+      "source": "netease",
+      "neteaseId": "1877316644",
+      "neteasePop": 90,
+      "artistName": "狂兆北, Barker888"
     },
     {
       "title": "爱河",
@@ -7150,20 +7150,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "nato"
     },
     {
-      "title": "tyler durden",
-      "album": "Let The Young Punks Dance",
-      "year": "2026",
-      "durationMs": 101156,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3374362165",
-      "source": "netease",
-      "neteaseId": "3374362165",
-      "neteasePop": 90,
-      "artistName": "nato, africakid"
-    },
-    {
       "title": "gleaming.wav",
       "album": "lnsc: summer camp",
       "year": "2026",
@@ -7176,6 +7162,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "neteaseId": "2085571071",
       "neteasePop": 90,
       "artistName": "nato, frankymo"
+    },
+    {
+      "title": "tyler durden",
+      "album": "Let The Young Punks Dance",
+      "year": "2026",
+      "durationMs": 101156,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3374362165",
+      "source": "netease",
+      "neteaseId": "3374362165",
+      "neteasePop": 90,
+      "artistName": "nato, africakid"
     },
     {
       "title": "爱神pt2",
@@ -7912,7 +7912,7 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3348140289",
       "source": "netease",
       "neteaseId": "3348140289",
-      "neteasePop": 65,
+      "neteasePop": 60,
       "artistName": "Molly Yam, DIMO REX"
     }
   ],
@@ -8272,20 +8272,6 @@ window.SUBLEVEL_TOP_TRACKS = {
       "artistName": "pakaowlla"
     },
     {
-      "title": "ㅃㅏ짐없ㅇㅣ",
-      "album": "burgundy",
-      "year": "2026",
-      "durationMs": 168107,
-      "previewUrl": null,
-      "artwork": null,
-      "appleUrl": null,
-      "externalUrl": "https://music.163.com/song?id=3440199781",
-      "source": "netease",
-      "neteaseId": "3440199781",
-      "neteasePop": 15,
-      "artistName": "pakaowlla"
-    },
-    {
       "title": "#nightmare",
       "album": "burgundy",
       "year": "2026",
@@ -8296,6 +8282,20 @@ window.SUBLEVEL_TOP_TRACKS = {
       "externalUrl": "https://music.163.com/song?id=3440200428",
       "source": "netease",
       "neteaseId": "3440200428",
+      "neteasePop": 15,
+      "artistName": "pakaowlla"
+    },
+    {
+      "title": "ㅃㅏ짐없ㅇㅣ",
+      "album": "burgundy",
+      "year": "2026",
+      "durationMs": 168107,
+      "previewUrl": null,
+      "artwork": null,
+      "appleUrl": null,
+      "externalUrl": "https://music.163.com/song?id=3440199781",
+      "source": "netease",
+      "neteaseId": "3440199781",
       "neteasePop": 15,
       "artistName": "pakaowlla"
     },
